@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.idea/
+.env
+PyWhatKit_DB.txt
+mic_test.py
+/*.png
+*.pdf
+contacts.json

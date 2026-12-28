@@ -1,0 +1,15 @@
+PyQt5
+SpeechRecognition
+PyAudio
+pywin32
+pyttsx3
+pywhatkit
+opencv-python
+numpy
+requests
+beautifulsoup4
+wikipedia
+PyPDF2
+pyjokes
+pyautogui
+mysql-connector-python
